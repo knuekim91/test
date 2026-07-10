@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>커피 주문 앱</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <h1>커피 주문 앱</h1>
+    <p>원하는 커피를 선택하고 주문해보세요.</p>
+  </header>
+
+  <main>
+    <section class="order-form">
+      <h2>주문하기</h2>
+
+      <label for="coffee-type">커피 종류</label>
+      <select id="coffee-type">
+        <option value="americano">아메리카노</option>
+        <option value="latte">라떼</option>
+        <option value="cappuccino">카푸치노</option>
+        <option value="mocha">모카</option>
+      </select>
+
+      <label for="size">사이즈</label>
+      <select id="size">
+        <option value="small">Small</option>
+        <option value="medium">Medium</option>
+        <option value="large">Large</option>
+      </select>
+
+      <label for="extras">추가 옵션</label>
+      <div class="extras">
+        <label><input type="checkbox" id="extra-shot" /> 샷 추가</label>
+        <label><input type="checkbox" id="extra-syrup" /> 시럽 추가</label>
+        <label><input type="checkbox" id="whipped-cream" /> 휘핑크림</label>
+      </div>
+
+      <button id="order-button">주문하기</button>
+    </section>
+
+    <section class="order-summary">
+      <h2>주문 요약</h2>
+      <div id="summary">
+        <p>아직 주문이 없습니다.</p>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
